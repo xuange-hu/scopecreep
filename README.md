@@ -1,6 +1,6 @@
 # scopecreep
 
-****这次发布给 OAuth app 多加了一个 `repo` scope，发版说明里一个字没提——scopecreep 比较两版权限清单，找出悄悄扩大的授权面。**** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
+**这次发布给 OAuth app 多加了一个 `repo` scope，发版说明里一个字没提——scopecreep 比较两版权限清单，找出悄悄扩大的授权面。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
 
