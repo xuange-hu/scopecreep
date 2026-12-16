@@ -39,7 +39,7 @@ def audit_files(before_path: str, after_path: str) -> Report:
     findings = []
     for scope in sorted(added):
         base = scope.split(":")[-1].lower()
-        if base in _ADMIN or scope.lower() in _ADMIN:
+        if ":" not in scope and (base in _ADMIN or scope.lower() in _ADMIN):
             findings.append(make(RULE_BY_ID, "after.json", 1, "SC001", "+" + scope + " (admin)"))
         elif scope.lower().startswith("write") or ":write" in scope.lower():
             findings.append(make(RULE_BY_ID, "after.json", 1, "SC002", "+" + scope + " (write)"))
