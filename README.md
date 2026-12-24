@@ -6,20 +6,28 @@
 
 ```bash
 cd scopecreep
-python -m pip install -e .
+python -m pip install "scopecreep @ git+https://github.com/xuange-hu/scopecreep@v1"
 python -m scopecreep --before config/before.json --after config/after.json
 python -m scopecreep --before config/before.json --after config/after.json --format json
 python -m scopecreep --before config/before.json --after config/after.json --fail-on critical
 ```
 
-第一条命令节选输出：
+第一条命令输出：
 
 ```text
 scopecreep report
-  scanned   : 5
-  findings  : 3
-  [critical  ] SC001 after.json:1 admin scope added
+  scanned   : 4
+  findings  : 5
+  [critical] SC001 after.json:1 admin scope added
              evidence: +repo (admin)
+  [high    ] SC002 after.json:1 write scope added
+             evidence: +write:repo (write)
+  [medium  ] SC003 after.json:1 scope count increased
+             evidence: 2 -> 4 scopes
+  [low     ] SC004 after.json:1 scope undocumented
+             evidence: +repo undocumented
+  [low     ] SC004 after.json:1 scope undocumented
+             evidence: +write:repo undocumented
 ```
 
 ## 规则表
