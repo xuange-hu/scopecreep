@@ -1,5 +1,8 @@
 # scopecreep
 
+
+[![ci](https://github.com/xuange-hu/scopecreep/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/xuange-hu/scopecreep/actions/workflows/ci.yml) [![v1](https://img.shields.io/badge/tag-v1-blue)](https://github.com/xuange-hu/scopecreep/releases/tag/v1)
+
 **这次发布给 OAuth app 多加了一个 `repo` scope，发版说明里一个字没提——scopecreep 比较两版权限清单，找出悄悄扩大的授权面。** 零依赖 Python 3.10+；text/json 双出口共用同一份 Report；每条结论带可复核证据。
 
 ## 三步跑通
